@@ -1,0 +1,1 @@
+import{B as a,E as s,P as t,tt as m}from"./ci5gUNoE.js";import{t as r}from"./DRIeAYp0.js";import{t as e}from"./BUeZi1LA.js";a();var o=t({name:"pump",__name:"index",setup:a=>(e("home"),(a,t)=>(m(),s(r,{variant:"page"})))});export{o as default};
